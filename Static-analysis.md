@@ -1,7 +1,3 @@
 # Welcome to the Static analysis wiki!
 
-At first we integrated our project to Codacy and got this result:
-![](http://i68.tinypic.com/11i028o.png)
-
-We have tried Vs code analyzer and got no errors, nor warnings.
-![](http://i67.tinypic.com/2whkxv4.png)
+<a href="http://tinypic.com?ref=xpzo6a" target="_blank"><img src="http://i65.tinypic.com/xpzo6a.png" border="0" alt="Image and video hosting by TinyPic"></a>
