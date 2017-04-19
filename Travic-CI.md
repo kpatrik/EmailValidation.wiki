@@ -1,6 +1,6 @@
 We added the procejt to Travis, for CI.
 
-We were missing the .travis.yml file, so we added that in an upcoming commit with this content:
+We were missing the **.travis.yml** file, so we added that in an upcoming commit with this content:
 
 `language: csharp`   
 `solution: EmailValidation.sln`
