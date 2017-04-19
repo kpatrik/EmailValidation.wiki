@@ -4,12 +4,8 @@ This project is a part of an assignment within the confines of **Budapest Univer
 
 The team's task is to create a easily managable project.
 
-**The team:**
-
-Balázs Berta
-
-Patrik Koleszár
-
-Dávid Móczár
-
-Márton Páli
+**The team:**  
+Balázs Berta  
+Patrik Koleszár  
+Dávid Móczár  
+Márton Páli  
