@@ -1,4 +1,4 @@
-##OpenCover and ReportGenerator
+## OpenCover and ReportGenerator
 
 We used theese tools to measure the coverage of the tests which were already in the UnitTests.cs file
 
