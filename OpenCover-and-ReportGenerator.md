@@ -1,9 +1,11 @@
-## OpenCover and ReportGenerator
+##OpenCover and ReportGenerator
 
 We used theese tools to measure the coverage of the tests which were already in the UnitTests.cs file
 
 Theese are the uncovered parts of the code based on the result of the measuring:
-![](http://tinypic.com/r/28h38ra/9)tested (line: 51)
+
+- EmailAttribute.cs
+	- no argument constructor is never tested (line: 51)
 
 	- IsValid method's exception thrown part when "validationContext == null" condition happens (line: 86)
 
