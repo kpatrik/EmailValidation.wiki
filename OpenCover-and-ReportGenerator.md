@@ -4,6 +4,8 @@ We used theese tools to measure the coverage of the tests which were already in 
 
 Theese are the uncovered parts of the code based on the result of the measuring:
 
+![](http://i63.tinypic.com/28h38ra.png)
+
 - EmailAttribute.cs
 	- no argument constructor is never tested (line: 51)
 
