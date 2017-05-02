@@ -4,6 +4,7 @@ We used theese tools to measure the coverage of the tests which were already in 
 
 Theese are the uncovered parts of the code based on the result of the measuring:
 
+![](http://i67.tinypic.com/a14w9k.png)
 ![](http://i63.tinypic.com/28h38ra.png)
 
 - EmailAttribute.cs
