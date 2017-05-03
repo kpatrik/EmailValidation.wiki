@@ -4,15 +4,16 @@ We used theese tools to measure the coverage of the tests which were already in 
 
 ### How to check the code coverage of the tests using OpenCover and ReportGenerator
 
-You can easily measure the code coverage of the tests by starting a console in directory "UnitTests/bin/Debug/"  
-First, you have to create a batch file, which will be used by the next command. The batch file is called **Tests.bat** the following:  
+You can easily measure the code coverage of the tests by navigating to "UnitTests/bin/Debug/"  
+First, you have to create a batch file, which will be used by the next command. The batch file is called **Tests.bat** and contains the following command:  
+
 `..\..\..\packages\NUnit.ConsoleRunner.3.6.1\tools\nunit3-console.exe UnitTests.dll`
 
-
-After that, you have to type the following commands:  
+After that, open a console here and type the following commands:  
 This command runs the tests and create a file named "reports.xml", where the details of the code coverage is written:  
 
 `..\..\..\packages\OpenCover.4.6.519\tools\OpenCover.Console.exe -target:Tests.bat -register:user -filter:+[EmailValidation]*`  
+
 This command converts the xml file to html format, and creates a local website, where you can see the results more confortable:  
 
 `..\..\..\packages\ReportGenerator.2.5.7\tools\ReportGenerator.exe -reports:results.xml -targetdir:coverage`
