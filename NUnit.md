@@ -7,4 +7,5 @@ With every commit, we've got closer and closer to make the coverage almost 100%.
 First, we created tests associated with the no argument constructor in EmailAttribute.cs  
 Then we decided to write tests about the overriden method, IsValid, which had some parts, which never had to run because of the values of the inputs.  
 
-
+After we added a few more tests, we got this result from OpenCover:
+![](http://i68.tinypic.com/16m5bwm.png)
