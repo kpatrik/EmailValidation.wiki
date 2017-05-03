@@ -8,13 +8,13 @@ You can easily measure the code coverage of the tests by starting a console in d
 
 This command runs the tests and create a file named "reports.xml", where the details of the code coverage is written:  
 
-..\..\..\packages\ReportGenerator.2.5.7\tools\ReportGenerator.exe
--reports:results.xml -targetdir:coverage
+..\..\..\packages\OpenCover.4.6.519\tools\OpenCover.Console.exe -t
+arget:Tests.bat -register:user -filter:+[EmailValidation]*
 
 This command converts the xml file to html format, and creates a local website, where you can see the results more confortable:  
 
-..\..\..\packages\OpenCover.4.6.519\tools\OpenCover.Console.exe -t
-arget:Tests.bat -register:user -filter:+[EmailValidation]*
+..\..\..\packages\ReportGenerator.2.5.7\tools\ReportGenerator.exe
+-reports:results.xml -targetdir:coverage
 
 ## The result of OpenCover  
 
